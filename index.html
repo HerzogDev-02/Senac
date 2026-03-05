@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Protagonismo Feminino | Torres, Lovelace, Curie, Tarsila, Sampaio</title>
+    <title>Protagonismo Feminino | Torres, Lovelace, Curie, Tarsila, Tatiana (Médica)</title>
     <!-- Fontes e ícones -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,8 +18,8 @@
 
         body {
             font-family: 'Quicksand', sans-serif;
-            background: linear-gradient(145deg, #fef9f0 0%, #fff5e9 100%);
-            color: #3c2e2b;
+            background: linear-gradient(145deg, #f0f5fa 0%, #eef3f0 100%);
+            color: #2c3e3c;
             line-height: 1.6;
             padding: 2rem 1.5rem;
         }
@@ -27,14 +27,13 @@
         .page {
             max-width: 1280px;
             margin: 0 auto;
-            background: rgba(255, 245, 240, 0.5);
+            background: rgba(240, 248, 250, 0.6);
             backdrop-filter: blur(3px);
             border-radius: 3rem 3rem 2rem 2rem;
-            box-shadow: 0 20px 40px -12px rgba(90, 50, 45, 0.2);
+            box-shadow: 0 20px 40px -12px rgba(30, 60, 70, 0.2);
             padding: 2.5rem 2rem;
         }
 
-        /* cabeçalho delicado */
         .header {
             text-align: center;
             margin-bottom: 3.5rem;
@@ -43,7 +42,7 @@
         .header h1 {
             font-size: 2.8rem;
             font-weight: 600;
-            color: #a65e4a;
+            color: #2b6c7e;
             letter-spacing: -0.5px;
             line-height: 1.2;
         }
@@ -52,7 +51,7 @@
             font-weight: 300;
             display: block;
             font-size: 1.6rem;
-            color: #bf7b6a;
+            color: #458f9e;
             margin-top: 0.5rem;
             letter-spacing: 0;
         }
@@ -61,15 +60,15 @@
             max-width: 650px;
             margin: 1.2rem auto 0;
             font-size: 1.2rem;
-            color: #755a52;
-            background: #ffeadd;
+            color: #2c5f68;
+            background: #d9e9ef;
             padding: 0.8rem 1.8rem;
             border-radius: 40px;
-            box-shadow: inset 0 1px 4px #fff, 0 4px 8px #f0dbd1;
+            box-shadow: inset 0 1px 4px #fff, 0 4px 8px #bdd3d9;
             font-weight: 500;
         }
 
-        /* grid de cards — protagonismo em destaque */
+        /* grid de cards */
         .protagonistas-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -78,11 +77,11 @@
         }
 
         .card {
-            background: #ffffffd6;
+            background: #fffffff2;
             backdrop-filter: blur(2px);
             border-radius: 2.5rem 1.5rem 2.5rem 1.5rem;
             padding: 2rem 1.3rem 1.8rem;
-            box-shadow: 0 15px 25px -8px rgba(140, 80, 70, 0.2), 0 0 0 1px #ffe4d6 inset;
+            box-shadow: 0 15px 25px -8px rgba(40, 90, 100, 0.15), 0 0 0 1px #cde1e7 inset;
             transition: all 0.25s ease;
             display: flex;
             flex-direction: column;
@@ -92,22 +91,21 @@
 
         .card:hover {
             transform: translateY(-8px);
-            box-shadow: 0 25px 35px -8px #b48a7a, 0 0 0 2px #f3c1ae inset;
+            box-shadow: 0 25px 35px -8px #6097a8, 0 0 0 2px #b0d3dd inset;
         }
 
-        /* ícone/círculo abstrato para cada mulher */
         .card-icon {
             width: 100px;
             height: 100px;
-            background: #edd9cf;
+            background: #d2e4e8;
             border-radius: 50% 30% 50% 30%;
             display: flex;
             align-items: center;
             justify-content: center;
             margin-bottom: 1.5rem;
-            color: #a65e4a;
+            color: #1d697b;
             font-size: 2.8rem;
-            box-shadow: 0 8px 0 #b38b7a, 0 12px 20px -10px #b38b7a;
+            box-shadow: 0 8px 0 #54818e, 0 12px 20px -10px #3f7b8a;
             transition: 0.2s;
         }
 
@@ -115,12 +113,12 @@
         .card:nth-child(2) .card-icon { background: #d9e0da; color: #3f6b5e; } /* Ada */
         .card:nth-child(3) .card-icon { background: #f5e1d9; color: #7b4f3b; } /* Marie */
         .card:nth-child(4) .card-icon { background: #c9d1cb; color: #b55b4a; } /* Tarsila */
-        .card:nth-child(5) .card-icon { background: #f2d7c0; color: #ac4e37; } /* Tatiana */
+        .card:nth-child(5) .card-icon { background: #c4e3e0; color: #176f7c; } /* Tatiana médica */
 
         .card h3 {
             font-size: 1.9rem;
             font-weight: 600;
-            color: #3f2d27;
+            color: #1d4a54;
             margin-bottom: 0.4rem;
             line-height: 1.2;
         }
@@ -128,48 +126,48 @@
         .card .subtitulo {
             font-weight: 600;
             font-size: 1.1rem;
-            color: #b3705b;
-            background: #f7eae2;
+            color: #34838f;
+            background: #dcf0f2;
             padding: 0.3rem 1rem;
             border-radius: 30px;
             margin-bottom: 1.3rem;
             letter-spacing: 0.3px;
-            border: 1px dashed #d9aa99;
+            border: 1px dashed #85b8c2;
         }
 
         .card p {
             font-size: 1rem;
-            color: #4f3e39;
+            color: #2b4f59;
             margin-bottom: 1.8rem;
             flex: 1;
             font-weight: 500;
-            background: #fefaf7;
+            background: #f0fafc;
             padding: 0.8rem;
             border-radius: 18px;
-            box-shadow: inset 0 1px 4px #ffe2d4;
+            box-shadow: inset 0 1px 4px #cbe2e9;
         }
 
         .card i {
             font-size: 1rem;
-            color: #a37565;
+            color: #3c7e8b;
             margin-top: 0.5rem;
             opacity: 0.8;
         }
 
-        /* assinatura visual do protagonismo */
+        /* frase de destaque */
         .frase-destaque {
-            background: #f3e1d6;
+            background: #cde5ea;
             border-radius: 4rem 4rem 2rem 2rem;
             padding: 2.2rem 2rem;
             margin: 4rem 0 2rem;
             text-align: center;
-            box-shadow: 0 1rem 0 #cfb6aa, inset 0 2px 10px #fff8f0;
+            box-shadow: 0 1rem 0 #98b9c2, inset 0 2px 10px #f4ffff;
         }
 
         .frase-destaque p {
             font-size: 2rem;
             font-weight: 400;
-            color: #4d332b;
+            color: #1e4f5a;
             max-width: 800px;
             margin: 0 auto;
             line-height: 1.4;
@@ -177,15 +175,15 @@
 
         .frase-destaque p strong {
             font-weight: 700;
-            color: #ac4e3b;
+            color: #0b5668;
         }
 
         .frase-destaque i {
-            color: #c47a62;
+            color: #2f7f8f;
             margin: 0 0.3rem;
         }
 
-        /* pequeno texto sobre a exposição */
+        /* seção sobre a médica Tatiana Sampaio em destaque */
         .legado {
             display: flex;
             flex-wrap: wrap;
@@ -202,70 +200,69 @@
         .legado-texto h2 {
             font-size: 2rem;
             font-weight: 600;
-            color: #a15741;
-            border-left: 8px solid #d9a690;
+            color: #1b727e;
+            border-left: 8px solid #75b6c2;
             padding-left: 1.5rem;
             margin-bottom: 1.5rem;
         }
 
         .legado-texto p {
             font-size: 1.15rem;
-            color: #4c3a34;
-            background: #f9ede7;
+            color: #215e68;
+            background: #e3f2f5;
             padding: 1.5rem;
             border-radius: 2rem;
-            box-shadow: 0 6px 0 #dcc2b7;
+            box-shadow: 0 6px 0 #b3d3da;
         }
 
         .mini-bio-sampaio {
             flex: 1;
-            min-width: 220px;
-            background: #f8e1d2;
+            min-width: 240px;
+            background: #d2ecee;
             border-radius: 2rem 2rem 2rem 0.5rem;
             padding: 1.5rem 1.2rem;
-            box-shadow: 0.8rem 0.8rem 0 #ac8b7b;
-            border: 1px solid #ffe7db;
+            box-shadow: 0.8rem 0.8rem 0 #5e9fad;
+            border: 1px solid #bbe4ec;
         }
 
         .mini-bio-sampaio h4 {
-            font-size: 1.8rem;
-            font-weight: 600;
-            color: #812e1b;
+            font-size: 2rem;
+            font-weight: 700;
+            color: #0b5f6b;
             margin-bottom: 0.25rem;
         }
 
         .mini-bio-sampaio .tag {
-            background: #a65e4a;
-            color: #fef1e8;
-            padding: 0.25rem 1rem;
-            border-radius: 30px;
+            background: #1c7786;
+            color: #f0fdfe;
+            padding: 0.3rem 1.2rem;
+            border-radius: 40px;
             display: inline-block;
             margin-bottom: 1rem;
             font-weight: 600;
-            font-size: 1rem;
+            font-size: 1.1rem;
+            letter-spacing: 0.5px;
         }
 
         .mini-bio-sampaio p {
-            color: #3e2d27;
+            color: #154e58;
             font-weight: 500;
         }
 
-        /* rodapé suave */
         .footer {
             margin-top: 4rem;
             text-align: center;
             font-size: 1.05rem;
-            color: #9c7b6f;
-            border-top: 2px dotted #dbb9ab;
+            color: #56858f;
+            border-top: 2px dotted #9ecbd3;
             padding-top: 2rem;
         }
 
         .footer i {
-            color: #b25d44;
+            color: #1f7483;
             margin: 0 4px;
         }
 
-        /* ajustes responsivos */
         @media (max-width: 600px) {
             .page { padding: 1.8rem 1rem; }
             .header h1 { font-size: 2rem; }
@@ -280,19 +277,19 @@
     <div class="header">
         <h1>
             protagonismo em cinco vozes
-            <span>✦ mulheres que (re)escreveram histórias ✦</span>
+            <span>✦ mulheres que transformaram o mundo ✦</span>
         </h1>
-        <p><i class="fas fa-leaf" style="margin-right: 8px;"></i> Fernanda · Ada · Marie · Tarsila · Tatiana <i class="fas fa-leaf" style="margin-left: 8px;"></i></p>
+        <p><i class="fas fa-leaf" style="margin-right: 8px;"></i> Fernanda · Ada · Marie · Tarsila · Tatiana (médica) <i class="fas fa-leaf" style="margin-left: 8px;"></i></p>
     </div>
 
-    <!-- Cards principais: cada mulher resumida com carinho -->
+    <!-- Cards: Fernanda, Ada, Marie, Tarsila e Tatiana Sampaio (médica) -->
     <div class="protagonistas-grid">
         <!-- Fernanda Torres -->
         <div class="card">
             <div class="card-icon"><i class="fas fa-mask"></i></div>
             <h3>Fernanda Torres</h3>
             <div class="subtitulo">atriz · escritora · ícone</div>
-            <p> protagonismo na dramaturgia brasileira, com prêmios internacionais e uma carreira que atravessa gerações. Autora de livros afiados, sua arte expõe o país com sensibilidade.</p>
+            <p>Protagonismo na dramaturgia brasileira, com prêmios internacionais e uma carreira que atravessa gerações. Autora de livros afiados, sua arte expõe o país com sensibilidade.</p>
             <i class="fas fa-star"></i>
         </div>
 
@@ -301,7 +298,7 @@
             <div class="card-icon"><i class="fas fa-code"></i></div>
             <h3>Ada Lovelace</h3>
             <div class="subtitulo">matemática · primeira programadora</div>
-            <p>visionária do século XIX, percebeu que máquinas poderiam ir além dos números. criou o primeiro algoritmo e imaginou a era digital antes dela existir.</p>
+            <p>Visionária do século XIX, percebeu que máquinas podiam ir além dos números. Criou o primeiro algoritmo e imaginou a era digital antes dela existir.</p>
             <i class="fas fa-robot"></i>
         </div>
 
@@ -310,7 +307,7 @@
             <div class="card-icon"><i class="fas fa-flask"></i></div>
             <h3>Marie Curie</h3>
             <div class="subtitulo">física · química · prêmios Nobel</div>
-            <p>única pessoa a ganhar Nobel em duas áreas distintas. descobriu o rádio e o polônio, revolucionou a medicina e a ciência, sempre com coragem e brilhantismo.</p>
+            <p>Única pessoa a ganhar Nobel em duas áreas distintas. Descobriu o rádio e o polônio, revolucionou a medicina e a ciência, sempre com coragem e brilhantismo.</p>
             <i class="fas fa-atom"></i>
         </div>
 
@@ -319,49 +316,50 @@
             <div class="card-icon"><i class="fas fa-paint-brush"></i></div>
             <h3>Tarsila do Amaral</h3>
             <div class="subtitulo">pintora · modernista · antropófaga</div>
-            <p>olhar que reinventou o brasil. com cores e formas únicas, foi figura central no movimento antropofágico, e sua obra "abaporu" tornou-se ícone da identidade nacional.</p>
+            <p>Olhar que reinventou o Brasil. Com cores e formas únicas, foi central no movimento antropofágico; sua obra "Abaporu" tornou-se ícone da identidade nacional.</p>
             <i class="fas fa-palette"></i>
         </div>
 
-        <!-- Tatiana Sampaio -->
+        <!-- Tatiana Sampaio (Médica) -->
         <div class="card">
-            <div class="card-icon"><i class="fas fa-microphone-alt"></i></div>
+            <div class="card-icon"><i class="fas fa-stethoscope"></i></div>
             <h3>Tatiana Sampaio</h3>
-            <div class="subtitulo">jornalista · comunicadora</div>
-            <p>voz potente do jornalismo baiano e brasileiro, com passagens marcantes na tv e rádio. sua trajetória inspira novas gerações a ocuparem espaços com ética e representatividade.</p>
-            <i class="fas fa-newspaper"></i>
+            <div class="subtitulo">médica · referência em saúde</div>
+            <p>Médica dedicada à clínica e à promoção da saúde, atuante na linha de frente e na formação de novos profissionais. Exemplo de protagonismo feminino na medicina brasileira.</p>
+            <i class="fas fa-heartbeat"></i>
         </div>
     </div>
 
-    <!-- frase com o nome de todas -->
+    <!-- frase que conecta todas -->
     <div class="frase-destaque">
         <p>
             <i class="fas fa-quote-left"></i>  <strong>Fernanda</strong>, <strong>Ada</strong>, <strong>Marie</strong>, <strong>Tarsila</strong>, <strong>Tatiana</strong>  <i class="fas fa-quote-right"></i> <br>
-            cada uma, à sua maneira, quebrou silêncios e ampliou horizontes.
+            cada uma, à sua maneira, expandiu horizontes e abriu caminhos.
         </p>
     </div>
 
-    <!-- pequeno espaço especial sobre Tatiana e legado coletivo -->
+    <!-- destaque especial para a médica Tatiana Sampaio e o legado coletivo -->
     <div class="legado">
         <div class="legado-texto">
-            <h2>resistência, arte e descoberta</h2>
-            <p>Do palco à ciência, das telas à reportagem — essas mulheres construíram protagonismo com talento e determinação. Fernanda Torres emociona e faz pensar; Ada Lovelace enxergou o futuro; Marie Curie transformou a física; Tarsila pintou uma nova nação; Tatiana Sampaio mostrou a força da comunicação feita por mulheres negras. Resumir é quase impossível, mas celebrar é necessário.</p>
+            <h2>ciência, arte e cuidado</h2>
+            <p>Do palco à ciência, das telas à medicina — essas mulheres construíram protagonismo com talento e determinação. Fernanda Torres emociona e faz pensar; Ada Lovelace enxergou o futuro; Marie Curie transformou a física; Tarsila pintou uma nova nação; e a médica <strong>Tatiana Sampaio</strong> representa tantas mulheres que salvam vidas e fortalecem o sistema de saúde com excelência e empatia. Resumir é quase impossível, mas celebrar é necessário.</p>
         </div>
         <div class="mini-bio-sampaio">
             <h4>Tatiana Sampaio</h4>
-            <div class="tag">presente!</div>
-            <p><i class="fas fa-camera-retro" style="margin-right: 6px;"></i> Repórter, âncora e referência. Com passagens pela TV Bahia (Rede Globo) e rádio, Tatiana inspira pelo profissionalismo e pela representatividade negra no jornalismo baiano. Protagonista diária das telas.</p>
+            <div class="tag">medicina</div>
+            <p><i class="fas fa-user-md" style="margin-right: 8px;"></i> Médica com atuação destacada na clínica, na docência e no cuidado humanizado. Sua trajetória inspira novas gerações de mulheres na área da saúde, unindo conhecimento técnico e escuta ativa.</p>
+            <p style="margin-top: 0.8rem;"><i class="fas fa-ribbon"></i> Protagonismo que salva vidas.</p>
         </div>
     </div>
 
-    <!-- rodapé simples e bonito -->
+    <!-- rodapé -->
     <div class="footer">
         <p>
             <i class="fas fa-asterisk"></i>  protagonismo feminino em resumo afetuoso  <i class="fas fa-asterisk"></i> <br>
-            <span style="font-size: 0.95rem;">Fernanda Torres · Ada Lovelace · Marie Curie · Tarsila do Amaral · Tatiana Sampaio</span>
+            <span style="font-size: 0.95rem;">Fernanda Torres · Ada Lovelace · Marie Curie · Tarsila do Amaral · Tatiana Sampaio (médica)</span>
         </p>
         <p style="margin-top: 1rem; font-size: 0.9rem;">
-            site criado com <i class="fas fa-heart" style="color: #c95f4a;"></i> para celebrar suas histórias
+            site criado com <i class="fas fa-heart" style="color: #1f7a8a;"></i> para celebrar suas histórias
         </p>
     </div>
 </div>
